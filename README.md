@@ -18,7 +18,7 @@ Images, the hero video and partner logos live in `assets/`.
 
 ## Viewing it on the web
 
-The site is plain HTML with no build step. Turn on GitHub Pages under **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`. It is served at `https://building-csd.github.io/`.
+The site is plain HTML with no build step. Turn on GitHub Pages under **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`. It is served at `https://csdberkeley.org/` (custom domain, set by the `CNAME` file; DNS at Porkbun).
 
 ## Still to fill in
 
