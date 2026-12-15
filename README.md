@@ -10,6 +10,7 @@ A static website for the Center for Spirituality and Dialogue (CSD), 2601 Durant
 | Our Space | `our-space.html` |
 | Events | `events.html` |
 | About | `about.html` |
+| Why now | `why-now.html` |
 | Host with us | `host-with-us.html` |
 | Our Team | `our-team.html` |
 | Support us | `support-us.html` |
